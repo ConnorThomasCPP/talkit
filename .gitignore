@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+
+# Node
+node_modules/
+dist/
+build/
+
+# Tauri / Rust
+src-tauri/target/
+
+# Python sidecar
+sidecar/.venv/
+sidecar/build/
+sidecar/dist/
+sidecar/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Local env
+.env
+.env.*

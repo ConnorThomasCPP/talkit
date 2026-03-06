@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recording</title>
+    <style>
+      :root {
+        --bg: rgba(18, 21, 26, 0.92);
+        --fg: #f2f5f7;
+        --muted: #95a2ad;
+        --accent: #59d7c2;
+      }
+      html, body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        background: transparent;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      .card {
+        margin: 8px;
+        height: calc(100% - 16px);
+        border-radius: 14px;
+        background: var(--bg);
+        color: var(--fg);
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        padding: 0 14px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+      .text .title {
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.2px;
+      }
+      .text .sub {
+        margin-top: 2px;
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .wave {
+        display: flex;
+        gap: 3px;
+        align-items: end;
+        height: 26px;
+      }
+      .bar {
+        width: 4px;
+        border-radius: 4px;
+        background: var(--accent);
+        animation: pulse 0.85s ease-in-out infinite;
+      }
+      .bar:nth-child(1) { height: 8px; animation-delay: 0.00s; }
+      .bar:nth-child(2) { height: 14px; animation-delay: 0.08s; }
+      .bar:nth-child(3) { height: 20px; animation-delay: 0.16s; }
+      .bar:nth-child(4) { height: 12px; animation-delay: 0.24s; }
+      .bar:nth-child(5) { height: 18px; animation-delay: 0.32s; }
+      .bar:nth-child(6) { height: 10px; animation-delay: 0.40s; }
+      @keyframes pulse {
+        0%, 100% { transform: scaleY(0.6); opacity: 0.6; }
+        50% { transform: scaleY(1.2); opacity: 1; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="text">
+        <div class="title">Recording</div>
+        <div class="sub">Speak now</div>
+      </div>
+      <div class="wave" aria-hidden="true">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+    </div>
+  </body>
+</html>
